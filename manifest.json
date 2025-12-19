@@ -1,0 +1,17 @@
+{
+  "device": "xiao_esp32c3_7p5",
+  "files": {
+    "toc.bin": {
+      "size": 8142,
+      "sha256": "579dae807f4c8f2971ae7194327c7d07b20b5d8bb38c099423c460ee55b48017"
+    },
+    "entries.bin": {
+      "size": 128380,
+      "sha256": "2d4126313a69062129e461e234281520e122578c985dd875f4e9f34f5651e927"
+    },
+    "texts.bin": {
+      "size": 686868,
+      "sha256": "d52d45bab9cefb738679eca179f83661cb47a5143edce6cf508fa164a7a0768d"
+    }
+  }
+}
